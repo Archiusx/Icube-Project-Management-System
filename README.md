@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧊 ICube PMS
+#  ICube PMS
 ## Design, build and deliver software in one workspace.
 **A software system design and delivery platform: planning, architecture, data modelling, code and documentation.**
 

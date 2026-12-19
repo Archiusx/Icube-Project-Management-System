@@ -391,11 +391,10 @@ sequenceDiagram
 ## ⚡ How to use it
 
 1. **Sign in** with your Google account.
-2. **Wait for approval.** An admin approves new accounts, and the page updates by itself once you are in.
-3. **Create a project**, add tasks to the Kanban board and invite your teammates by e-mail.
-4. **Design**: create ER diagrams, schemas, flowcharts and UI wireframes inside Files.
-5. **Build**: upload your code to the Dev Console, edit it, run it and commit.
-6. **Document and present**: write Docs, Sheets and Slides, then chat with your team.
+2. **Create a project** using right corner shown + icon, add tasks to the Kanban board and invite your teammates by e-mail.
+3. **Design**: create ER diagrams, schemas, flowcharts and UI wireframes , folders etc things inside the projects.
+4. **Build**: upload your code to the Dev Console, edit it, run it and commit.
+5. **Document and present**: write Docs, Sheets and Slides, then chat with your team.
 
 Works on phone, tablet and desktop, in light and dark mode.
 
